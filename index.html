@@ -9,9 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="raven-bone-sm.png">
-<meta name="description" content="Raven Clan Coaching: online bodybuilding, physique and lifestyle coaching with NPC competitor William Murray, plus in-person training in Metro Detroit.">
+<meta name="description" content="Raven Clan Coaching: online bodybuilding, physique and lifestyle coaching with NPC competitor William Murray, with in-person training in Metro Detroit coming soon.">
 <meta property="og:title" content="Raven Clan Coaching">
-<meta property="og:description" content="Online bodybuilding and lifestyle coaching, plus in-person training in Metro Detroit.">
+<meta property="og:description" content="Online bodybuilding and lifestyle coaching, with in-person training in Metro Detroit coming soon.">
 <meta property="og:image" content="https://ravenclancoaching.com/raven-black.png">
 <meta property="og:url" content="https://ravenclancoaching.com/">
 <link rel="stylesheet" href="style.css">
@@ -77,7 +77,7 @@
 <section class="band" id="memberships">
   <div class="wrap">
     <h2>Memberships</h2>
-    <p>Two online coaching paths for clients in any state, and the same two with in-person training for Metro Detroit.</p>
+    <p>Two online coaching paths for clients in any state, and the same two with in-person training in Metro Detroit, coming soon.</p>
     <div class="plans">
       <article class="plan">
         <div class="tag">Online · Any state</div>
@@ -96,21 +96,21 @@
         <ul><li>Custom training program and diet plan</li><li>Weekly check-ins and plan adjustments</li><li>Peak week plan</li><li>Backstage with you at Michigan shows</li><li>Out-of-state shows: in-person attendance discussed case by case</li></ul>
         <a class="btn" href="#apply" data-plan="competitor">Apply for competitor prep</a>
       </article>
-      <article class="plan">
-        <div class="tag">In person · Metro Detroit</div>
+      <article class="plan soon">
+        <div class="tag">In person · Metro Detroit <span class="soon-badge">Coming soon</span></div>
         <h3>Lifestyle + in-person</h3>
         <div class="price">$179<small> /month</small></div>
         <p>Online lifestyle coaching plus hands-on training sessions.</p>
         <ul><li>Everything in physique &amp; lifestyle</li><li>2 in-person training sessions a month</li><li>Form and technique coaching</li></ul>
-        <a class="btn ghost" href="#apply" data-plan="lifestyle-ip">Apply for lifestyle + in-person</a>
+        <span class="btn ghost off" aria-disabled="true">Coming soon</span>
       </article>
-      <article class="plan">
-        <div class="tag">In person · Metro Detroit</div>
+      <article class="plan soon">
+        <div class="tag">In person · Metro Detroit <span class="soon-badge">Coming soon</span></div>
         <h3>Competitor + in-person</h3>
         <div class="price">$279<small> /month</small></div>
         <p>Full contest prep plus hands-on sessions.</p>
         <ul><li>Everything in competitor prep</li><li>2 in-person training sessions a month</li><li>Posing practice</li></ul>
-        <a class="btn ghost" href="#apply" data-plan="competitor-ip">Apply for competitor + in-person</a>
+        <span class="btn ghost off" aria-disabled="true">Coming soon</span>
       </article>
     </div>
   </div>
@@ -162,7 +162,7 @@
   <div class="wrap">
     <h2>Questions</h2>
     <details><summary>Do I need to compete to work with you?</summary><p>No. The physique and lifestyle membership is built for people who want to transform their body and habits without ever stepping on stage.</p></details>
-    <details><summary>Can I join if I don't live in Michigan?</summary><p>Yes. Both online memberships work in any state. In-person training is only available in the Metro Detroit area.</p></details>
+    <details><summary>Can I join if I don't live in Michigan?</summary><p>Yes. Both online memberships work in any state. In-person training in the Metro Detroit area is coming soon.</p></details>
     <details><summary>What happens at a weekly check-in?</summary><p>You send progress photos, body weight and how training, food, sleep and energy went that week. I review everything, give honest feedback and adjust your plan.</p></details>
     <details><summary>How do I pay?</summary><p>After you sign your coaching agreement you pay securely online. Memberships bill monthly.</p></details>
     <details><summary>Do I need to see a doctor first?</summary><p>Everyone completes a health screening before starting. If anything on it calls for it, you'll need clearance from your doctor before we begin.</p></details>
@@ -183,7 +183,7 @@
       <label>Email<input id="email" name="email" type="email" required autocomplete="email"></label>
       <label>Phone<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
       <label>Where are you?<select id="where" name="location"><option>Metro Detroit</option><option>Elsewhere in Michigan</option><option>Outside Michigan (online)</option></select></label>
-      <label class="full">Membership<select id="plan" name="membership"><option value="lifestyle">Physique &amp; lifestyle ($100/mo founding)</option><option value="competitor">Competitor prep ($199/mo)</option><option value="lifestyle-ip">Lifestyle + in-person ($179/mo)</option><option value="competitor-ip">Competitor + in-person ($279/mo)</option><option value="unsure">Not sure yet</option></select></label>
+      <label class="full">Membership<select id="plan" name="membership"><option value="lifestyle">Physique &amp; lifestyle ($100/mo founding)</option><option value="competitor">Competitor prep ($199/mo)</option><option value="lifestyle-ip" disabled>Lifestyle + in-person (coming soon)</option><option value="competitor-ip" disabled>Competitor + in-person (coming soon)</option><option value="unsure">Not sure yet</option></select></label>
       <label class="full">Your goals and training history<textarea id="goals" name="goals" placeholder="What do you want to change? How long have you been training? Any shows in mind?"></textarea></label>
       <label class="check full"><input type="checkbox" id="ok" name="agreed" value="yes" required> I understand I'll sign a coaching agreement, liability waiver and health screening before starting.</label>
       <button class="btn full" type="submit">Send application</button>
@@ -193,7 +193,7 @@
 </section>
 
 <footer><div class="wrap">
-  <div class="row"><b style="font-family:Cinzel,serif;color:var(--ink);font-size:18px">Raven Clan Coaching</b><span>William Murray · NASM certified</span><span>Online coaching · In-person in Metro Detroit, MI</span><a href="https://www.instagram.com/murdogduo/" target="_blank" rel="noopener">Instagram @murdogduo</a><a href="wellness.html">Wellness partner</a></div>
+  <div class="row"><b style="font-family:Cinzel,serif;color:var(--ink);font-size:18px">Raven Clan Coaching</b><span>William Murray · NASM certified</span><span>Online coaching · In-person in Metro Detroit, MI coming soon</span><a href="https://www.instagram.com/murdogduo/" target="_blank" rel="noopener">Instagram @murdogduo</a><a href="wellness.html">Wellness partner</a></div>
   <p style="max-width:none">This website and coaching services are for general fitness and nutrition education and are not medical advice. Consult your physician before beginning any exercise or nutrition program. Results vary and depend on individual effort, consistency and other factors.</p>
   <span>© 2026 Raven Clan Coaching</span>
 </div></footer>

@@ -162,3 +162,9 @@ nav .links{align-items:center;flex-wrap:nowrap}
 .logo{white-space:nowrap}
 @media(max-width:1000px){nav .links>a[href*="instagram"]{display:none}}
 @media(max-width:440px){.logo span{display:none}}
+
+/* in-person plans: coming soon */
+.soon-badge{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:var(--red);color:#fff;font-size:12px;letter-spacing:.04em;text-transform:uppercase;vertical-align:1px}
+.plan.soon{opacity:.82}
+.plan.soon .price{color:var(--dim)}
+.btn.off,.btn.off:hover{border-color:var(--line);color:var(--dim);cursor:default}
