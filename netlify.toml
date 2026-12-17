@@ -1,0 +1,4 @@
+# Plain static site: no build step, publish the files in this folder as they are.
+[build]
+  publish = "."
+  command = ""
